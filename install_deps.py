@@ -339,6 +339,7 @@ special_modules = {'cleanup': Action.REMOVE, 'base': Action.INSTALL}
 if vm.passwd is None:
     special_modules['desktop'] = Action.INSTALL
 
+
 class Depend:
 
     packages = {}
