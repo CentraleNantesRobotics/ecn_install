@@ -128,6 +128,11 @@ export LC_NUMERIC="en_US.UTF-8"
 # Simplify VS code with CMake and clang
 export CMAKE_EXPORT_COMPILE_COMMANDS=1
 
+# multi thread make
+export CMAKE_GENERATOR="Unix Makefiles"
+export CMAKE_BUILD_PARALLEL_LEVEL="$(nproc)"
+export GNUMAKEFLAGS="-j${CMAKE_BUILD_PARALLEL_LEVEL}"
+
 # GZ version
 export GZ_VERSION=jetty
 
