@@ -72,7 +72,7 @@ duels:
 
 gazebo:
     ros2:
-        apt: [ros-gz,ros-gz-bridge]
+        apt: [ros-gz,ros-gz-bridge, localization-msgs-tools]
         git: [oKermorgant:pose_to_tf]
 
 baxter:
