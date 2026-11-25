@@ -823,7 +823,7 @@ for key in keys:
         info[mod.strip()] = dict(detail)
 
 # erase disabled modules
-disable = []
+disabled = []
 if 'disable' in info:
     disabled = info['disable']
     info.pop('disable')
@@ -831,7 +831,7 @@ if 'disable' in info:
 # student groups have list as value
 groups = [key for key in info if isinstance(info[key], list) and 'ignore' not in key]
 
-for mod in disable:
+for mod in disabled:
     if mod in info:
         info.pop(mod)
     for group in groups:
